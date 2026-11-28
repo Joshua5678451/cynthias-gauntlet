@@ -1,0 +1,56 @@
+[
+  {
+    "species": "weavile",
+    "moves": [
+      "ice-punch",
+      "night-slash",
+      "brick-break",
+      "quick-attack"
+    ]
+  },
+  {
+    "species": "garchomp",
+    "moves": [
+      "earthquake",
+      "dragon-claw",
+      "flamethrower",
+      "stone-edge"
+    ]
+  },
+  {
+    "species": "starmie",
+    "moves": [
+      "surf",
+      "thunderbolt",
+      "ice-beam",
+      "psychic"
+    ]
+  },
+  {
+    "species": "staraptor",
+    "moves": [
+      "brave-bird",
+      "heat-wave",
+      "aerial-ace",
+      "quick-attack"
+    ]
+  },
+  {
+    "species": "swinub",
+    "moves": [
+      "ice-shard",
+      "earthquake",
+      "ice-beam",
+      "body-slam"
+    ]
+  },
+  {
+    "species": "ralts",
+    "moves": [
+      "psychic",
+      "shadow-ball",
+      "thunderbolt",
+      "shadow-sneak"
+    ]
+  }
+]
